@@ -68,6 +68,8 @@ toc::[]
 
 * https://www.getdbt.com/[dbt] - Empowering data analysts and engineers to apply methodologies akin to those used by software engineers for constructing applications, dbt ensures data transformation processes align with established practices.
 
+* https://github.com/uf-hobi-informatics-lab/Ovid2[ovid2] - Data-driven, engine- and storage-agnostic AI harness for research ETL, running the same pipeline on Spark, DuckDB or Snowpark.
+
 == Formats
 
 * https://avro.apache.org/[Apache Avro] - A data serialization system.
